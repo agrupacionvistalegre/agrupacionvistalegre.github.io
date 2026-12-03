@@ -118,8 +118,8 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
 <section id="gracias">
   <h2>Si aún tienes algo pendiente</h2>
   <ul class="gracias-lista">
-    <li><strong>¿Tienes una copia del acta de escrutinio?</strong><span>Entrégala al responsable de tu colegio, si no lo has hecho ya.</span></li>
-    <li><strong>¿Rellenaste una hoja de denuncia?</strong><span>Entrega también tu copia al responsable de tu colegio.</span></li>
+    <li><strong>¿Tienes una copia del acta de escrutinio?</strong><span>Entrégala en mano en la agrupación o envía una foto por WhatsApp.</span></li>
+    <li><strong>¿Rellenaste una hoja de denuncia?</strong><span>Entrega también tu copia en la agrupación.</span></li>
     <li><strong>¿Dudas o algo que contar?</strong><span>Escribe en el grupo de WhatsApp de apoderados.</span></li>
   </ul>
   <h2>La guía sigue aquí</h2>
@@ -275,6 +275,14 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
       </ul>
     </div>
   </details>
+
+  <div class="llama">
+    <p>¿Dudas o problemas? <strong>Llama antes de discutir.</strong></p>
+    <a class="boton" id="llamar" href="#">
+      <b>Llamar al coordinador</b>
+      <span>Toca aquí para llamar</span>
+    </a>
+  </div>
 </section>
 
 
@@ -413,6 +421,10 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
   });
 
 
+
+  // El botón de llamar está desactivado: la jornada ha terminado y no lleva número.
+  var llamar = document.getElementById('llamar');
+  if (llamar) llamar.addEventListener('click', function (e) { e.preventDefault(); });
 
   // Pestañas: se ve solo una parte cada vez.
   var pestanas = ['gracias', 'esencial', 'mesa'];
