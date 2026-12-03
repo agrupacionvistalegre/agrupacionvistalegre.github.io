@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Guía del apoderado 29N</title>
+<title>Gracias, apoderados</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
@@ -84,6 +84,12 @@ details.es-ahora{border-color:var(--rojo);box-shadow:0 0 0 3px var(--rojo-suave)
 .fases a{background:var(--blanco);border:2px solid var(--tinta);border-radius:12px;padding:12px 8px;text-decoration:none;color:var(--tinta);display:flex;flex-direction:column;gap:2px;text-align:center;font-weight:700;font-size:16px}
 .fases a b{font-family:var(--display);font-size:22px;color:var(--rojo);line-height:1.1}
 .separador{border-top:4px solid var(--tinta);padding-top:22px}
+.gracias-lista{list-style:none;padding:0;gap:12px}
+.gracias-lista li{background:var(--blanco);border:2px solid var(--tinta);border-radius:14px;padding:14px 16px;display:flex;flex-direction:column;gap:4px}
+.gracias-lista strong{font-size:20px}
+.ir{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.ir a{background:var(--blanco);border:2px solid var(--tinta);border-radius:12px;padding:14px 10px;text-decoration:none;color:var(--tinta);text-align:center;font-weight:700;font-size:17px;min-height:60px;display:flex;align-items:center;justify-content:center}
+.archivo{background:var(--rojo-suave);border-radius:10px;padding:12px 14px;font-size:17px}
 footer{border-top:1px solid var(--linea);padding:20px 0 40px;color:var(--gris);font-size:16px}
 footer .ancho{display:flex;flex-direction:column;gap:8px}
 @media (max-width:400px){h1{font-size:46px}summary{font-size:19px}summary .hora{min-width:58px}}
@@ -93,21 +99,37 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
 <body>
 <header>
   <div class="ancho">
-    <p class="sobre">APODERADO · PSOE · DOMINGO 29 DE NOVIEMBRE</p>
-    <h1>Guía del apoderado</h1>
-    <p class="lema">Todo lo que tienes que saber para el día de la votación. Toca cada punto para abrirlo.</p>
+    <p class="sobre">APODERADOS · PSOE · ELECCIONES DEL 29 DE NOVIEMBRE</p>
+    <h1>Gracias. La jornada ha terminado.</h1>
+    <p class="lema">Estuvisteis en los colegios desde primera hora hasta el último voto del Senado. Gracias por vuestro tiempo y vuestro trabajo.</p>
   </div>
 </header>
 
 <nav aria-label="Secciones">
   <div class="ancho">
-    <a href="#esencial" data-tab="esencial" aria-current="true">Lo esencial</a>
+    <a href="#gracias" data-tab="gracias" aria-current="true">Gracias</a>
+    <a href="#esencial" data-tab="esencial">Lo esencial</a>
     <a href="#mesa" data-tab="mesa">La mesa por dentro</a>
-    <a href="#coordinador">Teléfono incidencias</a>
   </div>
 </nav>
 
 <main class="ancho">
+
+<section id="gracias">
+  <h2>Si aún tienes algo pendiente</h2>
+  <ul class="gracias-lista">
+    <li><strong>¿Tienes una copia del acta de escrutinio?</strong><span>Entrégala al responsable de tu colegio, si no lo has hecho ya.</span></li>
+    <li><strong>¿Rellenaste una hoja de denuncia?</strong><span>Entrega también tu copia al responsable de tu colegio.</span></li>
+    <li><strong>¿Dudas o algo que contar?</strong><span>Escribe en el grupo de WhatsApp de apoderados.</span></li>
+  </ul>
+  <h2>La guía sigue aquí</h2>
+  <p class="intro">La dejamos para consulta, tal como se usó el 29 de noviembre.</p>
+  <div class="ir">
+    <a href="#esencial" data-tab="esencial">Lo esencial</a>
+    <a href="#mesa" data-tab="mesa">La mesa por dentro</a>
+  </div>
+  <p class="archivo"><strong>Ojo:</strong> es la guía de las elecciones generales del 29 de noviembre de 2026. Para otras elecciones, revisa fechas, horarios y normas con el manual oficial.</p>
+</section>
 
 <section id="esencial">
   <h2>Lo esencial</h2>
@@ -127,8 +149,8 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
     </div>
   </details>
 
-  <details data-desde="0" data-hasta="540">
-    <summary><span class="hora">8:30</span><span class="txt">Antes de que abra el colegio <span class="ahora">AHORA</span></span><span class="mas" aria-hidden="true">+</span></summary>
+  <details>
+    <summary><span class="hora">8:30</span><span class="txt">Antes de que abra el colegio</span><span class="mas" aria-hidden="true">+</span></summary>
     <div class="dentro">
       <ul>
         <li>Llega al colegio a las 8:30.</li>
@@ -144,8 +166,8 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
     </div>
   </details>
 
-  <details data-desde="540" data-hasta="1200">
-    <summary><span class="hora">9:00</span><span class="txt">Empieza la votación <span class="ahora">AHORA</span></span><span class="mas" aria-hidden="true">+</span></summary>
+  <details>
+    <summary><span class="hora">9:00</span><span class="txt">Empieza la votación</span><span class="mas" aria-hidden="true">+</span></summary>
     <div class="dentro">
       <ul>
         <li>Quédate de pie, a la vista. Que se vea que el partido está en el colegio.</li>
@@ -157,7 +179,7 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
     </div>
   </details>
 
-  <details data-desde="540" data-hasta="1200">
+  <details>
     <summary><span class="hora">Todo el día</span><span class="txt">Qué tienes que vigilar</span><span class="mas" aria-hidden="true">+</span></summary>
     <div class="dentro">
       <ul>
@@ -178,19 +200,19 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
     <summary><span class="txt">Si pasa esto, haz esto</span><span class="mas" aria-hidden="true">+</span></summary>
     <div class="dentro">
       <div>
-        <div class="caso"><strong>Faltan papeletas del PSOE</strong><span>Avisa al presidente de la mesa. <a href="#coordinador">Llama al coordinador.</a></span></div>
+        <div class="caso"><strong>Faltan papeletas del PSOE</strong><span>Avisa al presidente de la mesa.</span></div>
         <div class="caso"><strong>Alguien hace propaganda o presiona</strong><span>Avisa al presidente de la mesa. Él manda en el colegio.</span></div>
         <div class="caso"><strong>La mesa duda del DNI de un votante</strong><span>El DNI caducado vale, si es el original y no una fotocopia. También vale la aplicación MiDNI en el móvil: la mesa tiene un lector para comprobarla.</span></div>
         <div class="caso"><strong>No te dejan entrar o mirar</strong><span>Enseña credencial y DNI. Puedes entrar en todos los colegios y mirar la votación y el recuento.</span></div>
-        <div class="caso"><strong>No hay interventor del PSOE en una mesa</strong><span>Puedes hacer tú de interventor en esa mesa: hablar con la mesa, pero sin votar sus decisiones. <a href="#coordinador">Pregunta antes al coordinador.</a></span></div>
-        <div class="caso"><strong>Ves algo irregular</strong><span>Dilo con calma. Rellena la <strong>hoja de denuncia</strong>: escribe con detalle lo que ha pasado. Preséntala en la propia mesa. Una copia es para la mesa y otra para nosotros. <a href="#coordinador">Llama al coordinador.</a></span></div>
-        <div class="caso"><strong>No estás de acuerdo con algo</strong><span>Dilo con calma. Pide que se escriba en el acta. <a href="#coordinador">Llama al coordinador.</a></span></div>
+        <div class="caso"><strong>No hay interventor del PSOE en una mesa</strong><span>Puedes hacer tú de interventor en esa mesa: hablar con la mesa, pero sin votar sus decisiones. Pregúntalo antes a la coordinación.</span></div>
+        <div class="caso"><strong>Ves algo irregular</strong><span>Dilo con calma. Rellena la <strong>hoja de denuncia</strong>: escribe con detalle lo que ha pasado. Preséntala en la propia mesa. Una copia es para la mesa y otra para nosotros.</span></div>
+        <div class="caso"><strong>No estás de acuerdo con algo</strong><span>Dilo con calma. Pide que se escriba en el acta.</span></div>
       </div>
     </div>
   </details>
 
-  <details data-desde="1200" data-hasta="1440">
-    <summary><span class="hora">20:00</span><span class="txt">El recuento <span class="ahora">AHORA</span></span><span class="mas" aria-hidden="true">+</span></summary>
+  <details>
+    <summary><span class="hora">20:00</span><span class="txt">El recuento</span><span class="mas" aria-hidden="true">+</span></summary>
     <div class="dentro">
       <ul>
         <li>A las 20:00 se cierra. Votan los que ya están dentro.</li>
@@ -231,7 +253,7 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
     </div>
   </details>
 
-  <details data-desde="1200" data-hasta="1440">
+  <details>
     <summary><span class="hora">Al acabar</span><span class="txt">Recoge los resultados</span><span class="mas" aria-hidden="true">+</span></summary>
     <div class="dentro">
       <ul>
@@ -369,15 +391,6 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
   </details>
 </section>
 
-<section id="coordinador">
-  <div class="llama">
-    <p>¿Dudas o problemas? <strong>Llama antes de discutir.</strong></p>
-    <a class="boton" id="llamar" href="#coordinador">
-      <b>Llamar al coordinador</b>
-      <span>Toca aquí para llamar</span>
-    </a>
-  </div>
-</section>
 
 </main>
 
@@ -399,24 +412,10 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
     });
   });
 
-  // El domingo 29, marca y abre el momento del día que toca.
-  var hoy = new Date();
-  if (hoy.getFullYear() === 2026 && hoy.getMonth() === 10 && hoy.getDate() === 29) {
-    var min = hoy.getHours() * 60 + hoy.getMinutes();
-    document.querySelectorAll('details[data-desde]').forEach(function (d) {
-      if (min >= +d.dataset.desde && min < +d.dataset.hasta) { d.classList.add('es-ahora'); d.open = true; }
-    });
-  }
 
-  // El botón de llamar monta el número al tocarlo, para que no quede escrito a la vista.
-  var llamar = document.getElementById('llamar');
-  if (llamar) llamar.addEventListener('click', function (e) {
-    e.preventDefault();
-    window.location.href = 'tel:+34' + ['673', '880', '901'].join('');
-  });
 
-  // Pestañas: se ve solo "Lo esencial" o solo "La mesa por dentro".
-  var pestanas = ['esencial', 'mesa'];
+  // Pestañas: se ve solo una parte cada vez.
+  var pestanas = ['gracias', 'esencial', 'mesa'];
   function mostrar(cual) {
     pestanas.forEach(function (id) {
       document.getElementById(id).hidden = id !== cual;
@@ -428,11 +427,12 @@ footer .ancho{display:flex;flex-direction:column;gap:8px}
     var h = location.hash.replace('#', '');
     if (h === 'mesa' || h === 'f1' || h === 'f2' || h === 'f3') mostrar('mesa');
     else if (h === 'esencial') mostrar('esencial');
+    else if (h === 'gracias') mostrar('gracias');
   }
-  mostrar('esencial');
+  mostrar('gracias');
   segunHash();
   window.addEventListener('hashchange', segunHash);
-  document.querySelectorAll('nav a[data-tab]').forEach(function (a) {
+  document.querySelectorAll('a[data-tab]').forEach(function (a) {
     a.addEventListener('click', function () {
       mostrar(a.dataset.tab);
       window.scrollTo(0, 0);
